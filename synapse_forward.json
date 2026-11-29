@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 146
+        "generation_epoch": 147
     },
-    "generation_epoch": 146,
-    "consensus_decision": 0.8773,
+    "generation_epoch": 147,
+    "consensus_decision": 0.8782,
     "command_pulse": [
-        0.8773,
-        0.1227
+        0.8782,
+        0.1218
     ],
     "features": [
-        0.8773,
-        0.1227
+        0.8782,
+        0.1218
     ],
     "gradients_for_ancestors": [
-        -0.0014,
+        -0.0013,
         -0.0004
     ],
-    "absorbed_sample": "Golodirsen: Golodirsen, sold under the brand name Vyondys 53, is a medication used for the treatment",
+    "absorbed_sample": "Streatham and Clapham High School: Streatham & Clapham High School is a private day school for girls",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "2c00d75d8d22df7931f854663f82d08130544b2ef7826b8de6216d59b473691e1f69d4293bd0260788a6d39a59d7e44fefdbae65779e0003ed923063464d9935"
+    "quantum_cid": "16a694a0d91d17d263853ba8b952a803aaa3e4c206e6cc544dc7e4be70d312f3c40ad9248f9b33a1e29cdad205d551a36c015687937633c9c5909ad661d39d00"
 }
