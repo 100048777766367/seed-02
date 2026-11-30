@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 149
+        "generation_epoch": 150
     },
-    "generation_epoch": 149,
-    "consensus_decision": 0.8784,
+    "generation_epoch": 150,
+    "consensus_decision": 0.8801,
     "command_pulse": [
-        0.8784,
-        0.1216
+        0.8801,
+        0.1199
     ],
     "features": [
-        0.8784,
-        0.1216
+        0.8801,
+        0.1199
     ],
     "gradients_for_ancestors": [
-        -0.0013,
+        -0.0012,
         -0.0004
     ],
-    "absorbed_sample": "Alan Neilson: Alan Neilson is a Welsh former professional footballer who works as a Professional Dev",
+    "absorbed_sample": "Dejan (despot): Dejan was a magnate who served Serbian Emperor Stefan Dušan as sevastokrator, and Em",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "8f013406874f491c4612dcae852b217c4db70b3329c6964438fa91c30a6a4287087757e3c4b8da7f4c0a24b690b8f4fc0f0b1ac35a47c960d2f623ea2f1127c2"
+    "quantum_cid": "f4c1cb04bea02634428b8960b8a268464d124f3b5ce129050bbaf0f6182e3300ec2b4c44e5dc0d64c17f86755ae89839a7048e166c5f992ee7f2f52ea6e8d99d"
 }
