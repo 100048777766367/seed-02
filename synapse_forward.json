@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 150
+        "generation_epoch": 151
     },
-    "generation_epoch": 150,
-    "consensus_decision": 0.8801,
+    "generation_epoch": 151,
+    "consensus_decision": 0.8821,
     "command_pulse": [
-        0.8801,
-        0.1199
+        0.8821,
+        0.1179
     ],
     "features": [
-        0.8801,
-        0.1199
+        0.8821,
+        0.1179
     ],
     "gradients_for_ancestors": [
-        -0.0012,
-        -0.0004
+        -0.0009,
+        -0.0003
     ],
-    "absorbed_sample": "Dejan (despot): Dejan was a magnate who served Serbian Emperor Stefan Dušan as sevastokrator, and Em",
+    "absorbed_sample": "Visit of Love: \"Visit of love\" is Sachi Tainaka's seventh single and was released on January 23, 200",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "f4c1cb04bea02634428b8960b8a268464d124f3b5ce129050bbaf0f6182e3300ec2b4c44e5dc0d64c17f86755ae89839a7048e166c5f992ee7f2f52ea6e8d99d"
+    "quantum_cid": "9a9bd94605a0dd18183da323fae36fe921723132196cef7c59b085b5bf02f7e88e98963645ac0a6107763d781dcf3e79b4b0a90aa9d11bb8f51c776a453e5a38"
 }
