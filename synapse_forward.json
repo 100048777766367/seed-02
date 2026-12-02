@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 152
+        "generation_epoch": 153
     },
-    "generation_epoch": 152,
-    "consensus_decision": 0.8823,
+    "generation_epoch": 153,
+    "consensus_decision": 0.8805,
     "command_pulse": [
-        0.8823,
-        0.1177
+        0.8805,
+        0.1195
     ],
     "features": [
-        0.8823,
-        0.1177
+        0.8805,
+        0.1195
     ],
     "gradients_for_ancestors": [
-        -0.001,
-        -0.0002
+        -0.0014,
+        -0.0004
     ],
-    "absorbed_sample": "Esther Township, Polk County, Minnesota: Esther Township is a township in Polk County, Minnesota, Un",
+    "absorbed_sample": "Andrew Gale: Andrew William Gale is an English cricket coach and former first-class cricketer, who w",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "a893a38e47a51c1bf9d1ae2d205410ba578077b2a61bbdeda12de34ae963006a2bbd3549039e149a6bd1d2897dbd09cb36a652ff69945231fad26b3f782c7834"
+    "quantum_cid": "81437744340539c1fedcbae158cb348bee22844c3efff34f5aa13c42df117b467acdd793d736453b3791b965d467b2a4a9d980676a9b03bd6275114ad9d044a5"
 }
