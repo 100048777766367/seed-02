@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 159
+        "generation_epoch": 160
     },
-    "generation_epoch": 159,
-    "consensus_decision": 0.8867,
+    "generation_epoch": 160,
+    "consensus_decision": 0.883,
     "command_pulse": [
-        0.8867,
-        0.1133
+        0.883,
+        0.117
     ],
     "features": [
-        0.8867,
-        0.1133
+        0.883,
+        0.117
     ],
     "gradients_for_ancestors": [
-        -0.0007,
-        -0.0001
+        -0.0013,
+        -0.0005
     ],
-    "absorbed_sample": "Biljarda: Biljarda is a former royal residence in Cetinje, the historic capital of Montenegro. The p",
+    "absorbed_sample": "Princeton Public Schools: Princeton Public Schools (PPS) is a comprehensive community public school ",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "64447fdfe143e56ac2d3eda679696de98f8663cb3841abcc04a01dc0e4310124f4dc1e7ba3bda5d815168b8b377eabca13ff17f9d8021c7bbbc7f0f102ce68ca"
+    "quantum_cid": "2d0ffc7e76ebc5be131a752ca2cee9d5f3de4fc3a36dacbb0624575105d1b319c0a60672c0a910295d9ade509126e1f18afc0c1d9ad7106b5cc659c6366ac764"
 }
