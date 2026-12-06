@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 160
+        "generation_epoch": 161
     },
-    "generation_epoch": 160,
-    "consensus_decision": 0.883,
+    "generation_epoch": 161,
+    "consensus_decision": 0.8873,
     "command_pulse": [
-        0.883,
-        0.117
+        0.8873,
+        0.1127
     ],
     "features": [
-        0.883,
-        0.117
+        0.8873,
+        0.1127
     ],
     "gradients_for_ancestors": [
-        -0.0013,
-        -0.0005
+        -0.0008,
+        -0.0002
     ],
-    "absorbed_sample": "Princeton Public Schools: Princeton Public Schools (PPS) is a comprehensive community public school ",
+    "absorbed_sample": "Sidney Cotton: Frederick Sidney Cotton was an Australian inventor, photographer and aviation and pho",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "2d0ffc7e76ebc5be131a752ca2cee9d5f3de4fc3a36dacbb0624575105d1b319c0a60672c0a910295d9ade509126e1f18afc0c1d9ad7106b5cc659c6366ac764"
+    "quantum_cid": "4dd47431303c45db7875ea211b1dd4bbe504740f867cec0afe77a68554fde958c099ff2d6b9787e298a20e80f3a70ffcd9a3893d2b09389f76f66c8b07dfa41c"
 }
