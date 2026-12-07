@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 161
+        "generation_epoch": 162
     },
-    "generation_epoch": 161,
-    "consensus_decision": 0.8873,
+    "generation_epoch": 162,
+    "consensus_decision": 0.8867,
     "command_pulse": [
-        0.8873,
-        0.1127
+        0.8867,
+        0.1133
     ],
     "features": [
-        0.8873,
-        0.1127
+        0.8867,
+        0.1133
     ],
     "gradients_for_ancestors": [
-        -0.0008,
-        -0.0002
+        -0.001,
+        -0.0003
     ],
-    "absorbed_sample": "Sidney Cotton: Frederick Sidney Cotton was an Australian inventor, photographer and aviation and pho",
+    "absorbed_sample": "European Union Institute for Security Studies: The European Union Institute for Security Studies (EU",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "4dd47431303c45db7875ea211b1dd4bbe504740f867cec0afe77a68554fde958c099ff2d6b9787e298a20e80f3a70ffcd9a3893d2b09389f76f66c8b07dfa41c"
+    "quantum_cid": "9d3adf66e4125f7d498acd613c4bad0aeb52f0d59f169b116d1d74dc587fb684fe7049a9777ee775c9cfef7a8ffe454eae713628ecf658793551d244267ac4b4"
 }
