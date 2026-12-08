@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 163
+        "generation_epoch": 164
     },
-    "generation_epoch": 163,
-    "consensus_decision": 0.8868,
+    "generation_epoch": 164,
+    "consensus_decision": 0.8879,
     "command_pulse": [
-        0.8868,
-        0.1132
+        0.8879,
+        0.1121
     ],
     "features": [
-        0.8868,
-        0.1132
+        0.8879,
+        0.1121
     ],
     "gradients_for_ancestors": [
-        -0.001,
+        -0.0009,
         -0.0002
     ],
-    "absorbed_sample": "High diving at the 2015 World Aquatics Championships: High diving at the 2015 World Aquatics Champio",
+    "absorbed_sample": "Rufous-fronted thornbird: The rufous-fronted thornbird, or common thornbird, is a species of bird in",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "05929980a41657b21773353aaea546d513c4ca9a93be4665fa1faeefedf5982c2392b8f0c14ca60588cc50aa5e403afe30dc608e4cd067c11c964e2d0ead4bf6"
+    "quantum_cid": "3fa2ab1956dc4dcc5f9ca1b68a2cc01a503056a3cea2679b06e1f2aca9a9746c4ac309124d8a5afd55eeb641ebd8e2304ac3b68db1a4c43bf1efd00cd2381663"
 }
