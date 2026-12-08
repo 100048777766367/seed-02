@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 162
+        "generation_epoch": 163
     },
-    "generation_epoch": 162,
-    "consensus_decision": 0.8867,
+    "generation_epoch": 163,
+    "consensus_decision": 0.8868,
     "command_pulse": [
-        0.8867,
-        0.1133
+        0.8868,
+        0.1132
     ],
     "features": [
-        0.8867,
-        0.1133
+        0.8868,
+        0.1132
     ],
     "gradients_for_ancestors": [
         -0.001,
-        -0.0003
+        -0.0002
     ],
-    "absorbed_sample": "European Union Institute for Security Studies: The European Union Institute for Security Studies (EU",
+    "absorbed_sample": "High diving at the 2015 World Aquatics Championships: High diving at the 2015 World Aquatics Champio",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "9d3adf66e4125f7d498acd613c4bad0aeb52f0d59f169b116d1d74dc587fb684fe7049a9777ee775c9cfef7a8ffe454eae713628ecf658793551d244267ac4b4"
+    "quantum_cid": "05929980a41657b21773353aaea546d513c4ca9a93be4665fa1faeefedf5982c2392b8f0c14ca60588cc50aa5e403afe30dc608e4cd067c11c964e2d0ead4bf6"
 }
