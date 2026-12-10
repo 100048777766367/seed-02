@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 166
+        "generation_epoch": 167
     },
-    "generation_epoch": 166,
-    "consensus_decision": 0.889,
+    "generation_epoch": 167,
+    "consensus_decision": 0.8888,
     "command_pulse": [
-        0.889,
-        0.111
+        0.8888,
+        0.1112
     ],
     "features": [
-        0.889,
-        0.111
+        0.8888,
+        0.1112
     ],
     "gradients_for_ancestors": [
-        -0.0008,
-        -0.0003
+        -0.0009,
+        -0.0002
     ],
-    "absorbed_sample": "Journal of Molecular Evolution: The Journal of Molecular Evolution is a monthly peer-reviewed scient",
+    "absorbed_sample": "Iolkos (ship): Iolkos is a ferry belonging to the Greek shipping company Seajets. Built between 1995",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "bbce95870c6942adf890ebb32bbe674a3f9b3e2f659807ff36cfe1064926d3a1f4ce1369a3cbacb8cf46e2767c46b57968f3683c38667ff76de05fb34b2ed2a2"
+    "quantum_cid": "ca65d94fda7ed36cb2ec156bc742d2274d1f6b7117dc9fe77419db0f58cdd193bb888ad168793de417568239ffff1ab1e35efb3085d5982d255da52951b56c99"
 }
