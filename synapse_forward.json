@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 168
+        "generation_epoch": 169
     },
-    "generation_epoch": 168,
-    "consensus_decision": 0.8877,
+    "generation_epoch": 169,
+    "consensus_decision": 0.8879,
     "command_pulse": [
-        0.8877,
-        0.1123
+        0.8879,
+        0.1121
     ],
     "features": [
-        0.8877,
-        0.1123
+        0.8879,
+        0.1121
     ],
     "gradients_for_ancestors": [
         -0.0011,
-        -0.0003
+        -0.0004
     ],
-    "absorbed_sample": "Roboski massacre: The Roboski massacre, also known as the Uludere incident, took place on December 2",
+    "absorbed_sample": "Northcote Tigers: The Northcote Tigers are a rugby league club based in Northcote, New Zealand. The ",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "0c51206b60ce59bf3a5975b17ee8424ba728dc98e1d449926695dd72c17b921357ffad85990e1e38fe076ff9a10753d961439ce5fa75db24e9a7dc6cce4a945c"
+    "quantum_cid": "e4ba7983864e699018cd1bc5e26ca01e38b0b1c699b9c7c3e235e6e0966eb3f7bfacbc6b92c423a183c7a2159b6964c45bf30ed0a2206e20871d2008685ff634"
 }
