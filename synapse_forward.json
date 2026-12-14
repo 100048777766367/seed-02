@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 171
+        "generation_epoch": 172
     },
-    "generation_epoch": 171,
-    "consensus_decision": 0.8909,
+    "generation_epoch": 172,
+    "consensus_decision": 0.8923,
     "command_pulse": [
-        0.8909,
-        0.1091
+        0.8923,
+        0.1077
     ],
     "features": [
-        0.8909,
-        0.1091
+        0.8923,
+        0.1077
     ],
     "gradients_for_ancestors": [
-        -0.0008,
-        -0.0002
+        -0.0006,
+        -0.0001
     ],
-    "absorbed_sample": "John Patrick Green: John Patrick Green is an American author and illustrator best known for creating",
+    "absorbed_sample": "ICasualties.org: iCasualties.org, formally the Iraq Coalition Casualty Count,\nis an independent webs",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "2e475c4b066c04f7f44ded3a1da5890b14d213463dd5b2afcd81bdf323b6e8f30916578a611fd2e9a2e3d642f09c340edda8cb2894fef2dd5794923cd9bf0763"
+    "quantum_cid": "ed32d352715982dbc8fd0e9c03f5bc3617555918acacf9e0f1578d4147689db7056912040ce87172e9240dcc0e9bb57af949eee1868b67b1d8e2eb997876a146"
 }
