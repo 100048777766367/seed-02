@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 176
+        "generation_epoch": 177
     },
-    "generation_epoch": 176,
-    "consensus_decision": 0.893,
+    "generation_epoch": 177,
+    "consensus_decision": 0.8932,
     "command_pulse": [
-        0.893,
-        0.107
+        0.8932,
+        0.1068
     ],
     "features": [
-        0.893,
-        0.107
+        0.8932,
+        0.1068
     ],
     "gradients_for_ancestors": [
-        -0.0007,
-        -0.0004
+        -0.0009,
+        -0.0002
     ],
-    "absorbed_sample": "Departments of the Second Mexican Empire: The departments of the Second Mexican Empire were the admi",
+    "absorbed_sample": "Edward J. Larson: Edward John Larson is an American historian and legal scholar. He is university pr",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "f715a7c0842f6ff9b5796504ab92c3d7f1cc27a621bfc1f506f1e9441a4ff462e32482d60d7b1d048c754c831561fd0d89ad297d9bf41de913a4d9d6b21309c9"
+    "quantum_cid": "1f1f8a1211b451f7cd8f1d7f0272baeb5fcd4673b3808045061d38b3ffe4d16e425e1962ed8315c4d3f5ce326857d4715dafcaba9ddc7b900d3b2335316cb4be"
 }
