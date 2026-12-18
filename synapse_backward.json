@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 181
+        "generation_epoch": 182
     },
-    "generation_epoch": 181,
-    "consensus_decision": 0.8951,
+    "generation_epoch": 182,
+    "consensus_decision": 0.8927,
     "command_pulse": [
-        0.8951,
-        0.1049
+        0.8927,
+        0.1073
     ],
     "features": [
-        0.8951,
-        0.1049
+        0.8927,
+        0.1073
     ],
     "gradients_for_ancestors": [
-        -0.0007,
-        -0.0003
+        -0.0011,
+        -0.0004
     ],
-    "absorbed_sample": "Yesshows: Yesshows is the second live album by the English progressive rock band Yes. It was release",
+    "absorbed_sample": "Chicago Fire season 7: The seventh season of Chicago Fire, an American drama television series from ",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "50dbca988558158bb393a1cb840c62f9980ff362cfff24c90e7562f1975ca3c241e27d0b6f527c42a489acd984fe898e0fea24389266be6978b16c549448a0dc"
+    "quantum_cid": "1b24d0dbb67e3d246ace1b821a0e4095bef654dc5db397d2c9edc817e98b09bb7a95dd17cec1030d4a988ef3430049980f25567d887e325c1071b2f7f48fd676"
 }
