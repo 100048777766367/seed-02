@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 180
+        "generation_epoch": 181
     },
-    "generation_epoch": 180,
-    "consensus_decision": 0.8941,
+    "generation_epoch": 181,
+    "consensus_decision": 0.8951,
     "command_pulse": [
-        0.8941,
-        0.1059
+        0.8951,
+        0.1049
     ],
     "features": [
-        0.8941,
-        0.1059
+        0.8951,
+        0.1049
     ],
     "gradients_for_ancestors": [
-        -0.0008,
-        -0.0002
+        -0.0007,
+        -0.0003
     ],
-    "absorbed_sample": "Gabriela Jasińska: Gabriela Jasińska is a Polish volleyball player. She is part of the Poland women'",
+    "absorbed_sample": "Yesshows: Yesshows is the second live album by the English progressive rock band Yes. It was release",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "b4eee50ad77a987b99a9e7df445cf31b2748d7363fed097f640d29db3eac15645762ee6834871c5a0bea995723b817667a5ccc57d32005c11877c0fe15180ba4"
+    "quantum_cid": "50dbca988558158bb393a1cb840c62f9980ff362cfff24c90e7562f1975ca3c241e27d0b6f527c42a489acd984fe898e0fea24389266be6978b16c549448a0dc"
 }
