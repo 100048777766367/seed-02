@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 186
+        "generation_epoch": 187
     },
-    "generation_epoch": 186,
-    "consensus_decision": 0.8959,
+    "generation_epoch": 187,
+    "consensus_decision": 0.8975,
     "command_pulse": [
-        0.8959,
-        0.1041
+        0.8975,
+        0.1025
     ],
     "features": [
-        0.8959,
-        0.1041
+        0.8975,
+        0.1025
     ],
     "gradients_for_ancestors": [
-        -0.0009,
+        -0.0007,
         -0.0002
     ],
-    "absorbed_sample": "CXCL5: C-X-C motif chemokine 5 is a protein that in humans is encoded by the CXCL5 gene.",
+    "absorbed_sample": "Tabara, Estonia: Tabara is a village in Saue Parish, Harju County in northern Estonia. Prior to the ",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "0563ab0c778a442048e7d70ac0c6ffe3b333d750e7ccc7c712248b11af1b1448375dabf31a4c23b1236fd04c9b31fd64d81e72d77a39502154450ca7ab2f8555"
+    "quantum_cid": "97ea6c7948a754ebeaabcfa6d1b64d935cd5efc99e5ce6778787943e46cb797fda0484a3efba152aa348d6f1170ee2065a9f3e12a6d0878a44317c641ebc1ba8"
 }
