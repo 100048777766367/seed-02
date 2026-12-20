@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 187
+        "generation_epoch": 188
     },
-    "generation_epoch": 187,
-    "consensus_decision": 0.8975,
+    "generation_epoch": 188,
+    "consensus_decision": 0.8966,
     "command_pulse": [
-        0.8975,
-        0.1025
+        0.8966,
+        0.1034
     ],
     "features": [
-        0.8975,
-        0.1025
+        0.8966,
+        0.1034
     ],
     "gradients_for_ancestors": [
-        -0.0007,
-        -0.0002
+        -0.0008,
+        -0.0003
     ],
-    "absorbed_sample": "Tabara, Estonia: Tabara is a village in Saue Parish, Harju County in northern Estonia. Prior to the ",
+    "absorbed_sample": "Hong Kong Sapling Cup: Hong Kong Sapling Cup was a Hong Kong domestic football competition contested",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "97ea6c7948a754ebeaabcfa6d1b64d935cd5efc99e5ce6778787943e46cb797fda0484a3efba152aa348d6f1170ee2065a9f3e12a6d0878a44317c641ebc1ba8"
+    "quantum_cid": "e14a9b181dea9f1578e8b0368ca0cc33d8af260e6993128b0fd3184c19f4eb638cbb83b0a86b32f3b652bd30d3dec851393b021a44d935703d02598264e96eed"
 }
