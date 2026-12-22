@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 192
+        "generation_epoch": 193
     },
-    "generation_epoch": 192,
-    "consensus_decision": 0.8967,
+    "generation_epoch": 193,
+    "consensus_decision": 0.8966,
     "command_pulse": [
-        0.8967,
-        0.1033
+        0.8966,
+        0.1034
     ],
     "features": [
-        0.8967,
-        0.1033
+        0.8966,
+        0.1034
     ],
     "gradients_for_ancestors": [
-        -0.0009,
-        -0.0004
+        -0.0011,
+        -0.0003
     ],
-    "absorbed_sample": "Academy of Music and Dramatic Arts (Esbjerg): Syddansk Musikkonservatorium - Danish National Academy",
+    "absorbed_sample": "Alavere, Jõgeva County: Alavere is a village in Jõgeva Parish, Jõgeva County in eastern Estonia.",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "c4d76c96de1a958ad8ade2ec2fc375d847f275c0f17db6ec77b7835410fa021327c153465c079b60af690f504ac46655934aa45d04cd23a164e5f840a233843b"
+    "quantum_cid": "d453b34c3bd79044cb041de2d61983b207b6486320988ee9fee3c63146d2b9006bcadd4ee321541b03d0faf757c0570674b247261ef70d6c96c5a5839e3036f0"
 }
