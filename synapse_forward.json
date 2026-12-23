@@ -6,9 +6,9 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 196
+        "generation_epoch": 197
     },
-    "generation_epoch": 196,
+    "generation_epoch": 197,
     "consensus_decision": 0.8982,
     "command_pulse": [
         0.8982,
@@ -22,12 +22,12 @@
         -0.001,
         -0.0003
     ],
-    "absorbed_sample": "Myriopteris: Myriopteris, commonly known as the lip ferns, is a genus of cheilanthoid ferns. Like ot",
+    "absorbed_sample": "Lewis Pollard: Sir Lewis Pollard whose will was dated 1526 when he retired to Grilstone in the paris",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "f2c9b9f3f89c8d421778494c22c660a316caad36bd076658b85dd2ede29c33c6c1498c833689557f1a48be308fdd7ed9bb30d5e7bd22cf37aa213b458353b73f"
+    "quantum_cid": "b2a7188d8e8e9e006dd61be9c488c6b1acd831b2855f538db523c888db8bd289c9fcc94f865f2cfae41e72ed420d9d1e7cdc3092ec1d247f3eb35d0ab772c703"
 }
