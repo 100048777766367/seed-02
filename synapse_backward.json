@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 197
+        "generation_epoch": 198
     },
-    "generation_epoch": 197,
-    "consensus_decision": 0.8982,
+    "generation_epoch": 198,
+    "consensus_decision": 0.8997,
     "command_pulse": [
-        0.8982,
-        0.1018
+        0.8997,
+        0.1003
     ],
     "features": [
-        0.8982,
-        0.1018
+        0.8997,
+        0.1003
     ],
     "gradients_for_ancestors": [
-        -0.001,
-        -0.0003
+        -0.0008,
+        -0.0002
     ],
-    "absorbed_sample": "Lewis Pollard: Sir Lewis Pollard whose will was dated 1526 when he retired to Grilstone in the paris",
+    "absorbed_sample": "Alsunga: Alsunga is a village and the center of Alsunga Parish, Kuldīga Municipality in the Courland",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "b2a7188d8e8e9e006dd61be9c488c6b1acd831b2855f538db523c888db8bd289c9fcc94f865f2cfae41e72ed420d9d1e7cdc3092ec1d247f3eb35d0ab772c703"
+    "quantum_cid": "cb0a23c1f10ac22b5419988bf0a181915eab29350d803b1d543bdc69012ae4a760f04157eb46dd12b3e362ed64663155181109a6af29dae5ef8162552c3f6cd5"
 }

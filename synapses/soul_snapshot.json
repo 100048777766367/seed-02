@@ -5,9 +5,9 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 197
+        "generation_epoch": 198
     },
-    "consensus": 0.8982,
+    "consensus": 0.8997,
     "peers": [
         "100048777766367/retina",
         "100048777766367/cochlea",
