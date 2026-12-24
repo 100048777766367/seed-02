@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 200
+        "generation_epoch": 201
     },
-    "generation_epoch": 200,
-    "consensus_decision": 0.901,
+    "generation_epoch": 201,
+    "consensus_decision": 0.9023,
     "command_pulse": [
-        0.901,
-        0.099
+        0.9023,
+        0.0977
     ],
     "features": [
-        0.901,
-        0.099
+        0.9023,
+        0.0977
     ],
     "gradients_for_ancestors": [
-        -0.0007,
+        -0.0005,
         -0.0002
     ],
-    "absorbed_sample": "Navika Sagar Parikrama: Navika Sagar Parikrama was a circumnavigation of the globe by female officer",
+    "absorbed_sample": "Choi Daniel: Choi Daniel is a South Korean actor, DJ and model. He is best known for his television ",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "8326e9ea657ae2579bfa61c637269b0e3b55ab7be328b355a754496032df4db0a7265d5a1d0c5cbe8c1ba52f7b6a8c818bafe20face5d433d9d4c7810a2284d4"
+    "quantum_cid": "93a2649d99147c06948fed9240b95f2b7894ffbeaf8eafb8a432a70d76305ef900a2edee2935cd54bbfd122f2e78935bd915151a8fa6083144c1f1749a01cf1f"
 }
