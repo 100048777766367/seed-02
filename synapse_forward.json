@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 207
+        "generation_epoch": 208
     },
-    "generation_epoch": 207,
-    "consensus_decision": 0.9024,
+    "generation_epoch": 208,
+    "consensus_decision": 0.9022,
     "command_pulse": [
-        0.9024,
-        0.0976
+        0.9022,
+        0.0978
     ],
     "features": [
-        0.9024,
-        0.0976
+        0.9022,
+        0.0978
     ],
     "gradients_for_ancestors": [
         -0.0008,
-        -0.0002
+        -0.0003
     ],
-    "absorbed_sample": "Om Shanti Om (album): Om Shanti Om is a live album by multi-instrumentalist Don Cherry. It was recor",
+    "absorbed_sample": "Lynn Colella: Lynn Ann Colella, also known for a period by her married name Lynn Colella-Bell, is an",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "fd42cd4a1a96ad20b7f6f97b01f744a308167983fd0f624add9078cb4d97e7eb8aadf97cd6f3942f2e37c316d7d7e35abad8b143f6ffceb248ca7ef6d974e416"
+    "quantum_cid": "df426e3221cbad8bf8754eaec080327c50a87a0cc957d1e350061c974a2c1f302ef5e7dc2f69b334ba7f6d4e556a0297c6b04751f947b6c007c92f79fa83299d"
 }
