@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 209
+        "generation_epoch": 210
     },
-    "generation_epoch": 209,
-    "consensus_decision": 0.9032,
+    "generation_epoch": 210,
+    "consensus_decision": 0.9037,
     "command_pulse": [
-        0.9032,
-        0.0968
+        0.9037,
+        0.0963
     ],
     "features": [
-        0.9032,
-        0.0968
+        0.9037,
+        0.0963
     ],
     "gradients_for_ancestors": [
-        -0.0008,
+        -0.0007,
         -0.0002
     ],
-    "absorbed_sample": "Casacoima Municipality: The Casacoima Municipality is one of the four municipalities (municipios) th",
+    "absorbed_sample": "Silene samojedorum: Silene samojedorum is a flowering plant in the family Caryophyllaceae.",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "8345d064162c8e6715fb2ad58052103a08000c70eea13272c7e3483d4d1a8835385da7b5b751735c83aa4684ef8758d404794a6458a909434bf4216225e512d4"
+    "quantum_cid": "0c6204e131c3630ed1395975ecf0a914b07bac5658c7f1cb13d30247f48cf2548ad762a58c7ba0167e8023f7fbaa386ecb8ff63c96b74bf5df7886b5980af1bd"
 }
