@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 208
+        "generation_epoch": 209
     },
-    "generation_epoch": 208,
-    "consensus_decision": 0.9022,
+    "generation_epoch": 209,
+    "consensus_decision": 0.9032,
     "command_pulse": [
-        0.9022,
-        0.0978
+        0.9032,
+        0.0968
     ],
     "features": [
-        0.9022,
-        0.0978
+        0.9032,
+        0.0968
     ],
     "gradients_for_ancestors": [
         -0.0008,
-        -0.0003
+        -0.0002
     ],
-    "absorbed_sample": "Lynn Colella: Lynn Ann Colella, also known for a period by her married name Lynn Colella-Bell, is an",
+    "absorbed_sample": "Casacoima Municipality: The Casacoima Municipality is one of the four municipalities (municipios) th",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "df426e3221cbad8bf8754eaec080327c50a87a0cc957d1e350061c974a2c1f302ef5e7dc2f69b334ba7f6d4e556a0297c6b04751f947b6c007c92f79fa83299d"
+    "quantum_cid": "8345d064162c8e6715fb2ad58052103a08000c70eea13272c7e3483d4d1a8835385da7b5b751735c83aa4684ef8758d404794a6458a909434bf4216225e512d4"
 }
