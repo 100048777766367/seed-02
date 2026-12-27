@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 211
+        "generation_epoch": 212
     },
-    "generation_epoch": 211,
-    "consensus_decision": 0.9074,
+    "generation_epoch": 212,
+    "consensus_decision": 0.9061,
     "command_pulse": [
-        0.9074,
-        0.0926
+        0.9061,
+        0.0939
     ],
     "features": [
-        0.9074,
-        0.0926
+        0.9061,
+        0.0939
     ],
     "gradients_for_ancestors": [
-        -0.0005,
-        -0.0002
+        -0.0004,
+        -0.0001
     ],
-    "absorbed_sample": "The Gun Hawk: The Gun Hawk is a 1963 American Western film directed by Edward Ludwig and starring Ro",
+    "absorbed_sample": "Throal: The Dwarf Kingdom: Throal: The Dwarf Kingdom is a 1996 role-playing game supplement publishe",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "2d5940930add0200c91d3191ce43c4492326d59c0df503d62b32e14364e8302e0fa6b08493fffc61d29c314817a00ee1b5e96d82cfc66af32994a61d4f2e0186"
+    "quantum_cid": "0f13d2260e021eadcfe384ec87d0660255f1d76ede1cebed60510280bfca0d667b044a9fb9a03780c064b7b3c6899279d17ea7d0ad5a5be77db1c60080c27d6b"
 }
