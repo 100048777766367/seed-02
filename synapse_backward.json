@@ -6,28 +6,28 @@
         "node_index": 2,
         "pulse_age": 1,
         "ancestor_root": "100048777766367/seed",
-        "generation_epoch": 220
+        "generation_epoch": 221
     },
-    "generation_epoch": 220,
-    "consensus_decision": 0.9071,
+    "generation_epoch": 221,
+    "consensus_decision": 0.9069,
     "command_pulse": [
-        0.9071,
-        0.0929
+        0.9069,
+        0.0931
     ],
     "features": [
-        0.9071,
-        0.0929
+        0.9069,
+        0.0931
     ],
     "gradients_for_ancestors": [
         -0.0006,
         -0.0002
     ],
-    "absorbed_sample": "Patricia Bernal: Patricia Bernal is a Mexican actress. She has appeared in more than twenty films an",
+    "absorbed_sample": "Wold Newton, Lincolnshire: Wold Newton is a village and civil parish in North East Lincolnshire, Eng",
     "gossip_network": [
         "100048777766367/retina",
         "100048777766367/cochlea",
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "33819dfdf5b41f769acdd023e3eebb9838ab75c6d2e4659f65ca7f4f5f9c82d37cb90a4063730be2af521ef905c3523616fec02dee574cdc7a93dd1400fbfe5e"
+    "quantum_cid": "8c241719c8a9155fc361112da55264f6b58a30de56054bc2fbac38c2052bd9c4a7cefccb1103e762c0bcd6d048fc5d225e4fbbd128f5555d8c0b2feb097aa0b7"
 }
